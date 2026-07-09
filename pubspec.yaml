@@ -1,0 +1,72 @@
+name: foodhub
+description: "A comprehensive food ordering and pickup application with multi-role support."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  cupertino_icons: ^1.0.8
+  
+  # State Management
+  flutter_bloc: ^9.1.0
+  equatable: ^2.0.7
+  
+  # Dependency Injection
+  get_it: ^8.0.3
+  
+  # Navigation
+  go_router: ^15.1.2
+  
+  # Network & API
+  dio: ^5.8.0
+  
+  # Local Storage
+  shared_preferences: ^2.5.3
+  sqflite: ^2.4.2
+  path: ^1.9.1
+  
+  # UI Components
+  google_fonts: ^6.2.1
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  flutter_rating_bar: ^4.0.1
+  
+  # Forms & Validation
+  formz: ^0.8.0
+  
+  # QR Code & Barcode
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^7.0.1
+  
+  # Image Handling
+  image_picker: ^1.1.2
+  
+  # Utilities
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  collection: ^1.19.1
+  
+  # Notifications
+  flutter_local_notifications: ^18.0.1
+  
+  # Animations
+  flutter_animate: ^4.5.2
+  supabase: ^2.14.0
+  supabase_flutter: ^2.16.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
